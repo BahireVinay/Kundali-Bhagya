@@ -1,0 +1,6 @@
+{
+  "name": "Vedic Vivaha Milan - Kundali Matching & 36 Guna Milan",
+  "description": "Comprehensive Vedic Kundali Matching mobile-first application with 36 Guna Milan, Ashta Koota scoring, Dosha cancellation analysis, bilingual English/Marathi support, and downloadable PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

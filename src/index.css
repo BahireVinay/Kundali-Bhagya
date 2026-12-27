@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-cinzel: 'Cinzel', serif;
+    --font-devanagari: 'Noto Sans Devanagari', 'Yantramanav', sans-serif;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', 'Yantramanav', sans-serif;
+}
+
+/* Custom scrollbar for clean mobile & desktop feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(254, 243, 199, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(180, 83, 9, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 83, 9, 0.7);
+}
+
+/* Devanagari numeral & text rendering sharpness */
+.devanagari-crisp {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Clean PDF container styling */
+#pdf-report-root {
+  background-color: #ffffff;
+  color: #1c1917;
+}
+

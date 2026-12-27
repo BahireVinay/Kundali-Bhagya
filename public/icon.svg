@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7f1d1d" />
+      <stop offset="50%" stop-color="#991b1b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <!-- Background with rounded corners for safe maskable zone -->
+  <rect width="512" height="512" rx="104" fill="url(#bgGrad)" />
+  
+  <!-- Outer Sacred Geometry Halo -->
+  <circle cx="256" cy="256" r="190" fill="none" stroke="url(#goldGrad)" stroke-width="4" stroke-dasharray="8 6" opacity="0.6" />
+  <circle cx="256" cy="256" r="172" fill="none" stroke="url(#goldGrad)" stroke-width="2" opacity="0.8" />
+  
+  <!-- Central Auspicious Motif: Sacred Kalash & Vivaha Knot -->
+  <g transform="translate(256, 256) scale(0.85)">
+    <!-- Kalash Base -->
+    <path d="M-50,110 L50,110 L40,130 L-40,130 Z" fill="url(#goldGrad)" />
+    <!-- Kalash Pot Body -->
+    <path d="M-80,40 C-90,95 -60,110 0,110 C60,110 90,95 80,40 C75,0 55,-20 35,-25 L-35,-25 C-55,-20 -75,0 -80,40 Z" fill="url(#goldGrad)" />
+    <!-- Kalash Neck Rim -->
+    <path d="M-45,-25 L45,-25 C50,-35 40,-45 0,-45 C-40,-45 -50,-35 -45,-25 Z" fill="#fbbf24" />
+    <!-- Mango Leaves (Amra Pallava) -->
+    <path d="M0,-45 C-40,-85 -70,-60 -80,-30 C-60,-20 -40,-35 0,-45 Z" fill="#15803d" />
+    <path d="M0,-45 C40,-85 70,-60 80,-30 C60,-20 40,-35 0,-45 Z" fill="#15803d" />
+    <path d="M0,-45 C-25,-95 -10,-120 0,-130 C10,-120 25,-95 0,-45 Z" fill="#16a34a" />
+    <!-- Coconut (Nariyal) with Tilak -->
+    <ellipse cx="0" cy="-60" rx="35" ry="42" fill="#78350f" />
+    <circle cx="0" cy="-60" r="10" fill="#dc2626" />
+    <!-- Auspicious Swastika/Shree emblem on pot -->
+    <circle cx="0" cy="50" r="28" fill="#7f1d1d" opacity="0.3" />
+    <path d="M-14,36 L14,36 M0,22 L0,50 M-14,50 L-14,43 M14,22 L14,29 M7,22 L14,22 M-7,50 L-14,50" stroke="#fef08a" stroke-width="4" stroke-linecap="round" fill="none" />
+  </g>
+</svg>
